@@ -126,4 +126,4 @@ Others
 
 ![alt text](ForgotPassword.png)
 
-**Author**: Shantanu B.
+**Author**: Deepak.
